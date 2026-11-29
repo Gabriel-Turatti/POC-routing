@@ -1,0 +1,48 @@
+
+
+# Nomes ideas
+# (X) Preventive Over Corrective (POC)
+# ( ) Something with "Meson Technique"?
+# ( ) ???
+
+
+# (X) Decay parameter
+# (X) Get benchmarks
+# (X) Qasm File reader
+# (X) Convert SWAPS to cnots
+# (X) Depth calculator
+# (X) Validation!!
+    # (X) Ask Evandro about Qasm
+# ( ) Give back same quantum and classical registers, map them back to their places or something??
+# (X) Is the Front layer being calculated correctly?
+# (X) Reimplement remap swap.
+
+# ( ) Evaluator of Error Rate
+# ( ) Get more Benchmarks
+# ( ) Fazer printar os valores de W, e parametros nos adapted circuits
+# ( ) Encorporar noise/gate time information in code.
+# (X) Swaps semantically move previous cnots out of place? 
+# (X) Comute Cnots that share a control qubit or target qubit
+# ( ) Comute rules with pauli's identities
+# (X) Preventive
+
+# ( ) NASSC code: circuit blocks as sub-DAGcircuits?
+
+
+
+# Ideas
+# (X) Quadratic cost scaling distance
+# ( ) put rules of prohibited swap insertion.
+# ( ) Depth-metric
+# ( ) 100 first gates for init-map estimation
+# (X) Direction of Swap matters A LOT
+# ( ) Rz redirect and swap redirections
+# ( ) The Meson Technique
+
+
+
+
+
+
+
+

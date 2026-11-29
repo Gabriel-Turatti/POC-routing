@@ -1,0 +1,6781 @@
+This is the final result of a Batch of benchmark tests.
+
+Test #1. Grid 6x6 -> grover-noancilla_nativegates_ibm_qiskit_opt2_9.qasm
+
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20652 (13728 + 6924)
+Total Depth: 26378 (22888 + 3490)
+Time: 0.9562170999124646s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20689 (13728 + 6961)
+Total Depth: 26376 (22888 + 3488)
+Time: 1.0565655000973493s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21319 (13728 + 7591)
+Total Depth: 26601 (22888 + 3713)
+Time: 1.2747398999053985s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20638 (13728 + 6910)
+Total Depth: 25937 (22888 + 3049)
+Time: 1.168844300089404s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20941 (13728 + 7213)
+Total Depth: 26667 (22888 + 3779)
+Time: 1.1933774000499398s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20380 (13728 + 6652)
+Total Depth: 26618 (22888 + 3730)
+Time: 1.0232571000233293s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20644 (13728 + 6916)
+Total Depth: 26616 (22888 + 3728)
+Time: 0.9872659998945892s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20717 (13728 + 6989)
+Total Depth: 25820 (22888 + 2932)
+Time: 1.284888000227511s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20496 (13728 + 6768)
+Total Depth: 26384 (22888 + 3496)
+Time: 1.199896499980241s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21069 (13728 + 7341)
+Total Depth: 26639 (22888 + 3751)
+Time: 1.1700240999925882s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20599 (13728 + 6871)
+Total Depth: 25891 (22888 + 3003)
+Time: 1.1008419999852777s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21081 (13728 + 7353)
+Total Depth: 26574 (22888 + 3686)
+Time: 1.1320980000309646s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20979 (13728 + 7251)
+Total Depth: 26643 (22888 + 3755)
+Time: 1.1341149001382291s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21003 (13728 + 7275)
+Total Depth: 26646 (22888 + 3758)
+Time: 1.0318712000735104s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20740 (13728 + 7012)
+Total Depth: 26420 (22888 + 3532)
+Time: 1.006394499912858s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20128 (13728 + 6400)
+Total Depth: 26331 (22888 + 3443)
+Time: 1.0471529001370072s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20475 (13728 + 6747)
+Total Depth: 26684 (22888 + 3796)
+Time: 1.155401499941945s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20838 (13728 + 7110)
+Total Depth: 26462 (22888 + 3574)
+Time: 1.009061000077054s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20573 (13728 + 6845)
+Total Depth: 26337 (22888 + 3449)
+Time: 0.9967853000853211s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21527 (13728 + 7799)
+Total Depth: 26882 (22888 + 3994)
+Time: 1.0494173001497984s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20976 (13728 + 7248)
+Total Depth: 26147 (22888 + 3259)
+Time: 0.9824508999008685s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20723 (13728 + 6995)
+Total Depth: 26753 (22888 + 3865)
+Time: 1.051792399957776s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20653 (13728 + 6925)
+Total Depth: 26288 (22888 + 3400)
+Time: 1.0254855998791754s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20158 (13728 + 6430)
+Total Depth: 25903 (22888 + 3015)
+Time: 1.178871699841693s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 22638 (13728 + 8910)
+Total Depth: 27771 (22888 + 4883)
+Time: 1.5046135999727994s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19373 (13728 + 5645)
+Total Depth: 25885 (22888 + 2997)
+Time: 1.5449365000240505s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20890 (13728 + 7162)
+Total Depth: 26080 (22888 + 3192)
+Time: 1.5242359000258148s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20266 (13728 + 6538)
+Total Depth: 25934 (22888 + 3046)
+Time: 1.5535881998948753s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20614 (13728 + 6886)
+Total Depth: 25532 (22888 + 2644)
+Time: 1.533217100193724s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21617 (13728 + 7889)
+Total Depth: 27084 (22888 + 4196)
+Time: 1.51191999996081s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20181 (13728 + 6453)
+Total Depth: 25885 (22888 + 2997)
+Time: 1.4443259998224676s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20212 (13728 + 6484)
+Total Depth: 26314 (22888 + 3426)
+Time: 1.4399838000535965s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20117 (13728 + 6389)
+Total Depth: 25951 (22888 + 3063)
+Time: 1.5347212001215667s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20828 (13728 + 7100)
+Total Depth: 26408 (22888 + 3520)
+Time: 1.4237231998704374s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20836 (13728 + 7108)
+Total Depth: 27046 (22888 + 4158)
+Time: 1.6546807999256998s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20599 (13728 + 6871)
+Total Depth: 26499 (22888 + 3611)
+Time: 1.472721799975261s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20200 (13728 + 6472)
+Total Depth: 26407 (22888 + 3519)
+Time: 1.3494758000597358s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20952 (13728 + 7224)
+Total Depth: 26297 (22888 + 3409)
+Time: 1.4956257999874651s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20797 (13728 + 7069)
+Total Depth: 26528 (22888 + 3640)
+Time: 1.6599624000955373s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21137 (13728 + 7409)
+Total Depth: 26690 (22888 + 3802)
+Time: 1.6758161999750882s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20186 (13728 + 6458)
+Total Depth: 26382 (22888 + 3494)
+Time: 1.2869643000885844s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19863 (13728 + 6135)
+Total Depth: 25509 (22888 + 2621)
+Time: 1.3158605999778956s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20722 (13728 + 6994)
+Total Depth: 26715 (22888 + 3827)
+Time: 1.3377547999843955s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20038 (13728 + 6310)
+Total Depth: 25862 (22888 + 2974)
+Time: 1.5227087000384927s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21317 (13728 + 7589)
+Total Depth: 26622 (22888 + 3734)
+Time: 1.3684376999735832s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19871 (13728 + 6143)
+Total Depth: 26288 (22888 + 3400)
+Time: 1.6378927000332624s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20120 (13728 + 6392)
+Total Depth: 26124 (22888 + 3236)
+Time: 1.4715652000159025s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20591 (13728 + 6863)
+Total Depth: 25958 (22888 + 3070)
+Time: 1.3959369000513107s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 23062 (13728 + 9334)
+Total Depth: 27918 (22888 + 5030)
+Time: 1.703446300001815s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19911 (13728 + 6183)
+Total Depth: 25929 (22888 + 3041)
+Time: 1.4773916001431644s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19971 (13728 + 6243)
+Total Depth: 25771 (22888 + 2883)
+Time: 2.1221624999307096s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20563 (13728 + 6835)
+Total Depth: 26514 (22888 + 3626)
+Time: 1.875301299849525s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21129 (13728 + 7401)
+Total Depth: 26368 (22888 + 3480)
+Time: 2.193195200059563s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20968 (13728 + 7240)
+Total Depth: 26403 (22888 + 3515)
+Time: 2.206157899927348s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21016 (13728 + 7288)
+Total Depth: 26345 (22888 + 3457)
+Time: 2.303073500050232s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20833 (13728 + 7105)
+Total Depth: 26452 (22888 + 3564)
+Time: 2.149878399912268s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20487 (13728 + 6759)
+Total Depth: 25911 (22888 + 3023)
+Time: 2.1904469998553395s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20980 (13728 + 7252)
+Total Depth: 26670 (22888 + 3782)
+Time: 2.2730653998441994s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20483 (13728 + 6755)
+Total Depth: 26643 (22888 + 3755)
+Time: 2.333531499840319s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20438 (13728 + 6710)
+Total Depth: 25889 (22888 + 3001)
+Time: 2.2353190002031624s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20581 (13728 + 6853)
+Total Depth: 26426 (22888 + 3538)
+Time: 2.1289119999855757s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19834 (13728 + 6106)
+Total Depth: 26080 (22888 + 3192)
+Time: 2.1617279001511633s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20157 (13728 + 6429)
+Total Depth: 26224 (22888 + 3336)
+Time: 2.128500600112602s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21031 (13728 + 7303)
+Total Depth: 26277 (22888 + 3389)
+Time: 2.2987287999130785s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20475 (13728 + 6747)
+Total Depth: 26089 (22888 + 3201)
+Time: 2.3682568001095206s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20199 (13728 + 6471)
+Total Depth: 26240 (22888 + 3352)
+Time: 2.1108350998256356s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20397 (13728 + 6669)
+Total Depth: 26388 (22888 + 3500)
+Time: 2.4767823999281973s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20164 (13728 + 6436)
+Total Depth: 25808 (22888 + 2920)
+Time: 2.3246452999301255s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20787 (13728 + 7059)
+Total Depth: 26253 (22888 + 3365)
+Time: 2.3117237999103963s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21373 (13728 + 7645)
+Total Depth: 26661 (22888 + 3773)
+Time: 2.3949776000808924s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20844 (13728 + 7116)
+Total Depth: 26390 (22888 + 3502)
+Time: 2.4316398999653757s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20628 (13728 + 6900)
+Total Depth: 26441 (22888 + 3553)
+Time: 2.0590014001354575s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20737 (13728 + 7009)
+Total Depth: 26237 (22888 + 3349)
+Time: 2.2506655999459326s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20608 (13728 + 6880)
+Total Depth: 26559 (22888 + 3671)
+Time: 2.386267499998212s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21114 (13728 + 7386)
+Total Depth: 26728 (22888 + 3840)
+Time: 2.646560800028965s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20066 (13728 + 6338)
+Total Depth: 25885 (22888 + 2997)
+Time: 3.340840900084004s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19863 (13728 + 6135)
+Total Depth: 25872 (22888 + 2984)
+Time: 3.775044299894944s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19714 (13728 + 5986)
+Total Depth: 25535 (22888 + 2647)
+Time: 3.74520600005053s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20528 (13728 + 6800)
+Total Depth: 25640 (22888 + 2752)
+Time: 3.772459900006652s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21710 (13728 + 7982)
+Total Depth: 26553 (22888 + 3665)
+Time: 3.858478599926457s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20082 (13728 + 6354)
+Total Depth: 25655 (22888 + 2767)
+Time: 3.4653322999365628s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20252 (13728 + 6524)
+Total Depth: 25711 (22888 + 2823)
+Time: 3.6565364999696612s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19950 (13728 + 6222)
+Total Depth: 25985 (22888 + 3097)
+Time: 3.597088099922985s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21078 (13728 + 7350)
+Total Depth: 26390 (22888 + 3502)
+Time: 3.823952800128609s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20229 (13728 + 6501)
+Total Depth: 26160 (22888 + 3272)
+Time: 3.7642177001107484s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20116 (13728 + 6388)
+Total Depth: 26416 (22888 + 3528)
+Time: 3.942993399919942s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19487 (13728 + 5759)
+Total Depth: 25446 (22888 + 2558)
+Time: 3.4411420999094844s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20003 (13728 + 6275)
+Total Depth: 25946 (22888 + 3058)
+Time: 3.474088199902326s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19785 (13728 + 6057)
+Total Depth: 25689 (22888 + 2801)
+Time: 3.2432041000574827s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20775 (13728 + 7047)
+Total Depth: 25924 (22888 + 3036)
+Time: 3.448318400187418s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19651 (13728 + 5923)
+Total Depth: 25982 (22888 + 3094)
+Time: 3.3864235000219196s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19854 (13728 + 6126)
+Total Depth: 25861 (22888 + 2973)
+Time: 3.06848039990291s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21149 (13728 + 7421)
+Total Depth: 26442 (22888 + 3554)
+Time: 3.3343641001265496s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20816 (13728 + 7088)
+Total Depth: 26204 (22888 + 3316)
+Time: 3.5316867001820356s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20690 (13728 + 6962)
+Total Depth: 26053 (22888 + 3165)
+Time: 3.6246938998810947s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20091 (13728 + 6363)
+Total Depth: 26138 (22888 + 3250)
+Time: 3.786225999938324s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20026 (13728 + 6298)
+Total Depth: 25947 (22888 + 3059)
+Time: 4.033063399838284s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20311 (13728 + 6583)
+Total Depth: 25776 (22888 + 2888)
+Time: 3.5045886000152677s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19791 (13728 + 6063)
+Total Depth: 25693 (22888 + 2805)
+Time: 3.6588957000058144s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21512 (13728 + 7784)
+Total Depth: 25951 (22888 + 3063)
+Time: 3.5805544001050293s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19911 (13728 + 6183)
+Total Depth: 25771 (22888 + 2883)
+Time: 5.696053299820051s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20094 (13728 + 6366)
+Total Depth: 25570 (22888 + 2682)
+Time: 5.983691800152883s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20042 (13728 + 6314)
+Total Depth: 26214 (22888 + 3326)
+Time: 5.873487399891019s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20757 (13728 + 7029)
+Total Depth: 26477 (22888 + 3589)
+Time: 5.648598100058734s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21100 (13728 + 7372)
+Total Depth: 25956 (22888 + 3068)
+Time: 6.077177200000733s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20035 (13728 + 6307)
+Total Depth: 25762 (22888 + 2874)
+Time: 5.495355099905282s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19916 (13728 + 6188)
+Total Depth: 25926 (22888 + 3038)
+Time: 5.4125826000235975s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21024 (13728 + 7296)
+Total Depth: 26442 (22888 + 3554)
+Time: 5.362594099948183s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20159 (13728 + 6431)
+Total Depth: 25765 (22888 + 2877)
+Time: 5.540901999920607s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21136 (13728 + 7408)
+Total Depth: 25989 (22888 + 3101)
+Time: 5.577909899875522s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20003 (13728 + 6275)
+Total Depth: 26258 (22888 + 3370)
+Time: 5.216826300136745s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19919 (13728 + 6191)
+Total Depth: 25653 (22888 + 2765)
+Time: 5.639491300098598s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21024 (13728 + 7296)
+Total Depth: 26442 (22888 + 3554)
+Time: 5.555421000113711s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20538 (13728 + 6810)
+Total Depth: 26128 (22888 + 3240)
+Time: 5.347504999954253s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20671 (13728 + 6943)
+Total Depth: 25618 (22888 + 2730)
+Time: 6.010922299930826s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20272 (13728 + 6544)
+Total Depth: 26000 (22888 + 3112)
+Time: 5.419800600036979s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19786 (13728 + 6058)
+Total Depth: 25448 (22888 + 2560)
+Time: 5.6804193002171814s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20473 (13728 + 6745)
+Total Depth: 25510 (22888 + 2622)
+Time: 6.231673299800605s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20132 (13728 + 6404)
+Total Depth: 25429 (22888 + 2541)
+Time: 6.698858899995685s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21921 (13728 + 8193)
+Total Depth: 26293 (22888 + 3405)
+Time: 6.480589299928397s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19805 (13728 + 6077)
+Total Depth: 25802 (22888 + 2914)
+Time: 6.063979400089011s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20687 (13728 + 6959)
+Total Depth: 25698 (22888 + 2810)
+Time: 6.698996999999508s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 22192 (13728 + 8464)
+Total Depth: 25683 (22888 + 2795)
+Time: 6.642803099937737s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20669 (13728 + 6941)
+Total Depth: 25497 (22888 + 2609)
+Time: 6.355117900064215s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 22616 (13728 + 8888)
+Total Depth: 26722 (22888 + 3834)
+Time: 5.847882800037041s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20293 (13728 + 6565)
+Total Depth: 26021 (22888 + 3133)
+Time: 8.570576000027359s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19933 (13728 + 6205)
+Total Depth: 25938 (22888 + 3050)
+Time: 7.871560900006443s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20650 (13728 + 6922)
+Total Depth: 26044 (22888 + 3156)
+Time: 8.385464400053024s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21026 (13728 + 7298)
+Total Depth: 25599 (22888 + 2711)
+Time: 8.82581129996106s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20961 (13728 + 7233)
+Total Depth: 26283 (22888 + 3395)
+Time: 9.947699799900874s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20503 (13728 + 6775)
+Total Depth: 25788 (22888 + 2900)
+Time: 9.447419699979946s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19699 (13728 + 5971)
+Total Depth: 25746 (22888 + 2858)
+Time: 8.958113000029698s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19446 (13728 + 5718)
+Total Depth: 25206 (22888 + 2318)
+Time: 9.088717099977657s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19602 (13728 + 5874)
+Total Depth: 25229 (22888 + 2341)
+Time: 9.186924800043926s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21306 (13728 + 7578)
+Total Depth: 26210 (22888 + 3322)
+Time: 9.757524800021201s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20276 (13728 + 6548)
+Total Depth: 26241 (22888 + 3353)
+Time: 9.423726399894804s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19699 (13728 + 5971)
+Total Depth: 25740 (22888 + 2852)
+Time: 9.226476900046691s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20192 (13728 + 6464)
+Total Depth: 25978 (22888 + 3090)
+Time: 9.861464299960062s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20579 (13728 + 6851)
+Total Depth: 25656 (22888 + 2768)
+Time: 9.930496299872175s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 22039 (13728 + 8311)
+Total Depth: 26921 (22888 + 4033)
+Time: 9.605200899997726s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20783 (13728 + 7055)
+Total Depth: 26211 (22888 + 3323)
+Time: 9.843938000034541s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21246 (13728 + 7518)
+Total Depth: 26614 (22888 + 3726)
+Time: 8.979765299940482s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19898 (13728 + 6170)
+Total Depth: 25429 (22888 + 2541)
+Time: 9.461646500043571s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20707 (13728 + 6979)
+Total Depth: 25693 (22888 + 2805)
+Time: 9.08551779994741s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21499 (13728 + 7771)
+Total Depth: 26027 (22888 + 3139)
+Time: 9.252741100033745s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19755 (13728 + 6027)
+Total Depth: 25579 (22888 + 2691)
+Time: 9.31997080007568s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20147 (13728 + 6419)
+Total Depth: 25582 (22888 + 2694)
+Time: 9.310886099934578s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20451 (13728 + 6723)
+Total Depth: 25948 (22888 + 3060)
+Time: 8.100411299848929s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20756 (13728 + 7028)
+Total Depth: 26057 (22888 + 3169)
+Time: 8.256795400055125s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19983 (13728 + 6255)
+Total Depth: 25072 (22888 + 2184)
+Time: 7.535799199948087s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20187 (13728 + 6459)
+Total Depth: 25496 (22888 + 2608)
+Time: 11.878960199886933s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20063 (13728 + 6335)
+Total Depth: 26070 (22888 + 3182)
+Time: 12.096810900140554s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20343 (13728 + 6615)
+Total Depth: 26002 (22888 + 3114)
+Time: 11.912983800051734s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20723 (13728 + 6995)
+Total Depth: 25681 (22888 + 2793)
+Time: 12.268873500172049s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20741 (13728 + 7013)
+Total Depth: 26384 (22888 + 3496)
+Time: 12.054498500190675s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20560 (13728 + 6832)
+Total Depth: 26217 (22888 + 3329)
+Time: 12.050942099886015s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20878 (13728 + 7150)
+Total Depth: 26219 (22888 + 3331)
+Time: 13.674415899906307s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19692 (13728 + 5964)
+Total Depth: 25781 (22888 + 2893)
+Time: 13.058064700104296s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20345 (13728 + 6617)
+Total Depth: 25800 (22888 + 2912)
+Time: 14.692529699997976s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20393 (13728 + 6665)
+Total Depth: 26046 (22888 + 3158)
+Time: 14.244467300130054s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19931 (13728 + 6203)
+Total Depth: 26253 (22888 + 3365)
+Time: 12.728665000060573s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20664 (13728 + 6936)
+Total Depth: 25875 (22888 + 2987)
+Time: 13.905426200013608s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20600 (13728 + 6872)
+Total Depth: 26409 (22888 + 3521)
+Time: 13.12258299998939s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21587 (13728 + 7859)
+Total Depth: 26265 (22888 + 3377)
+Time: 13.496326399967074s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20447 (13728 + 6719)
+Total Depth: 26076 (22888 + 3188)
+Time: 13.243548200000077s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20952 (13728 + 7224)
+Total Depth: 26716 (22888 + 3828)
+Time: 13.49063690006733s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19831 (13728 + 6103)
+Total Depth: 25468 (22888 + 2580)
+Time: 13.20723870000802s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20458 (13728 + 6730)
+Total Depth: 26220 (22888 + 3332)
+Time: 13.90325289987959s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 19816 (13728 + 6088)
+Total Depth: 25535 (22888 + 2647)
+Time: 13.705239500151947s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 22126 (13728 + 8398)
+Total Depth: 26237 (22888 + 3349)
+Time: 14.163662599865347s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20274 (13728 + 6546)
+Total Depth: 26010 (22888 + 3122)
+Time: 13.469352500047535s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20056 (13728 + 6328)
+Total Depth: 25380 (22888 + 2492)
+Time: 13.948198600206524s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 20482 (13728 + 6754)
+Total Depth: 25454 (22888 + 2566)
+Time: 14.349807400023565s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 21518 (13728 + 7790)
+Total Depth: 26444 (22888 + 3556)
+Time: 14.651521499967203s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: False.
+
+Total 2-Gates: 22069 (13728 + 8341)
+Total Depth: 26661 (22888 + 3773)
+Time: 13.904143499908969s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20346 (13728 + 6618)
+Total Depth: 26702 (22888 + 3814)
+Time: 1.2252338998951018s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20465 (13728 + 6737)
+Total Depth: 26056 (22888 + 3168)
+Time: 1.0527841998264194s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20584 (13728 + 6856)
+Total Depth: 26025 (22888 + 3137)
+Time: 1.1570848000701517s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20615 (13728 + 6887)
+Total Depth: 25575 (22888 + 2687)
+Time: 1.1141888001002371s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20861 (13728 + 7133)
+Total Depth: 26200 (22888 + 3312)
+Time: 1.1347207999788225s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20879 (13728 + 7151)
+Total Depth: 26306 (22888 + 3418)
+Time: 1.1141818999312818s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20809 (13728 + 7081)
+Total Depth: 26985 (22888 + 4097)
+Time: 1.0333143000025302s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21249 (13728 + 7521)
+Total Depth: 26601 (22888 + 3713)
+Time: 1.3077492001466453s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20792 (13728 + 7064)
+Total Depth: 25456 (22888 + 2568)
+Time: 1.1622234999667853s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20820 (13728 + 7092)
+Total Depth: 26325 (22888 + 3437)
+Time: 1.2319591999985278s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20987 (13728 + 7259)
+Total Depth: 26108 (22888 + 3220)
+Time: 1.2932136000599712s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20905 (13728 + 7177)
+Total Depth: 26373 (22888 + 3485)
+Time: 1.1673693000338972s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20682 (13728 + 6954)
+Total Depth: 26112 (22888 + 3224)
+Time: 1.1702743999194354s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20697 (13728 + 6969)
+Total Depth: 26382 (22888 + 3494)
+Time: 0.9841656000353396s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21280 (13728 + 7552)
+Total Depth: 26501 (22888 + 3613)
+Time: 1.2832669999916106s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20156 (13728 + 6428)
+Total Depth: 26491 (22888 + 3603)
+Time: 1.0260411999188364s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21023 (13728 + 7295)
+Total Depth: 27100 (22888 + 4212)
+Time: 1.0159553999546915s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20720 (13728 + 6992)
+Total Depth: 26489 (22888 + 3601)
+Time: 0.9755953999701887s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21688 (13728 + 7960)
+Total Depth: 26267 (22888 + 3379)
+Time: 1.3706082999706268s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21288 (13728 + 7560)
+Total Depth: 26381 (22888 + 3493)
+Time: 1.242767499992624s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20718 (13728 + 6990)
+Total Depth: 25999 (22888 + 3111)
+Time: 1.1763309999369085s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20480 (13728 + 6752)
+Total Depth: 26273 (22888 + 3385)
+Time: 1.0258199002128094s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20809 (13728 + 7081)
+Total Depth: 26347 (22888 + 3459)
+Time: 1.2111191998701543s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20698 (13728 + 6970)
+Total Depth: 26082 (22888 + 3194)
+Time: 1.1983882000204176s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21052 (13728 + 7324)
+Total Depth: 26659 (22888 + 3771)
+Time: 1.1190671999938786s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20166 (13728 + 6438)
+Total Depth: 26214 (22888 + 3326)
+Time: 1.388210800010711s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 19851 (13728 + 6123)
+Total Depth: 25872 (22888 + 2984)
+Time: 1.3995529999956489s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21957 (13728 + 8229)
+Total Depth: 26420 (22888 + 3532)
+Time: 1.5726701999083161s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21079 (13728 + 7351)
+Total Depth: 25829 (22888 + 2941)
+Time: 1.5945264999754727s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21173 (13728 + 7445)
+Total Depth: 26415 (22888 + 3527)
+Time: 1.5663674999959767s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20689 (13728 + 6961)
+Total Depth: 26476 (22888 + 3588)
+Time: 1.4724251998122782s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20767 (13728 + 7039)
+Total Depth: 26431 (22888 + 3543)
+Time: 1.5292048000264913s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21288 (13728 + 7560)
+Total Depth: 26183 (22888 + 3295)
+Time: 1.4079464999958873s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21168 (13728 + 7440)
+Total Depth: 26281 (22888 + 3393)
+Time: 1.6396363999228925s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20458 (13728 + 6730)
+Total Depth: 26181 (22888 + 3293)
+Time: 1.5060606999322772s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20728 (13728 + 7000)
+Total Depth: 26506 (22888 + 3618)
+Time: 1.5531043000519276s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21150 (13728 + 7422)
+Total Depth: 26828 (22888 + 3940)
+Time: 1.5917366999201477s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20163 (13728 + 6435)
+Total Depth: 25987 (22888 + 3099)
+Time: 1.5664041999261826s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21041 (13728 + 7313)
+Total Depth: 26250 (22888 + 3362)
+Time: 1.5480899999383837s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21106 (13728 + 7378)
+Total Depth: 26380 (22888 + 3492)
+Time: 1.5204888998996466s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20527 (13728 + 6799)
+Total Depth: 26466 (22888 + 3578)
+Time: 1.4936948001850396s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20045 (13728 + 6317)
+Total Depth: 26241 (22888 + 3353)
+Time: 1.5688873000908643s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20552 (13728 + 6824)
+Total Depth: 26490 (22888 + 3602)
+Time: 1.7156194997951388s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20630 (13728 + 6902)
+Total Depth: 26098 (22888 + 3210)
+Time: 1.5762616000138223s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21170 (13728 + 7442)
+Total Depth: 26692 (22888 + 3804)
+Time: 1.7323338000569493s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20435 (13728 + 6707)
+Total Depth: 26544 (22888 + 3656)
+Time: 1.4766424000263214s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20437 (13728 + 6709)
+Total Depth: 26426 (22888 + 3538)
+Time: 1.439778900006786s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20009 (13728 + 6281)
+Total Depth: 26049 (22888 + 3161)
+Time: 1.4368424999993294s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20916 (13728 + 7188)
+Total Depth: 26577 (22888 + 3689)
+Time: 1.5873650999274105s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20708 (13728 + 6980)
+Total Depth: 26729 (22888 + 3841)
+Time: 1.6754113999195397s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20401 (13728 + 6673)
+Total Depth: 26785 (22888 + 3897)
+Time: 2.2747867999132723s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20918 (13728 + 7190)
+Total Depth: 26985 (22888 + 4097)
+Time: 2.2024352001026273s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20803 (13728 + 7075)
+Total Depth: 26034 (22888 + 3146)
+Time: 2.468234300147742s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20715 (13728 + 6987)
+Total Depth: 25925 (22888 + 3037)
+Time: 2.4559053000994027s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21096 (13728 + 7368)
+Total Depth: 26667 (22888 + 3779)
+Time: 2.3120522999670357s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20159 (13728 + 6431)
+Total Depth: 26439 (22888 + 3551)
+Time: 1.9153995998203754s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20330 (13728 + 6602)
+Total Depth: 26349 (22888 + 3461)
+Time: 2.264541999902576s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21233 (13728 + 7505)
+Total Depth: 27013 (22888 + 4125)
+Time: 2.237134600058198s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20754 (13728 + 7026)
+Total Depth: 26796 (22888 + 3908)
+Time: 2.369755099993199s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20093 (13728 + 6365)
+Total Depth: 25921 (22888 + 3033)
+Time: 2.256006100215018s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20258 (13728 + 6530)
+Total Depth: 26305 (22888 + 3417)
+Time: 2.529153399867937s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21247 (13728 + 7519)
+Total Depth: 26903 (22888 + 4015)
+Time: 2.455850699916482s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21197 (13728 + 7469)
+Total Depth: 26656 (22888 + 3768)
+Time: 2.4060271000489593s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20733 (13728 + 7005)
+Total Depth: 26203 (22888 + 3315)
+Time: 2.341309799812734s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21028 (13728 + 7300)
+Total Depth: 26977 (22888 + 4089)
+Time: 2.5297050999943167s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20527 (13728 + 6799)
+Total Depth: 26590 (22888 + 3702)
+Time: 2.1257728000637144s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 19839 (13728 + 6111)
+Total Depth: 26381 (22888 + 3493)
+Time: 2.2739887998905033s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20818 (13728 + 7090)
+Total Depth: 26691 (22888 + 3803)
+Time: 2.22686759987846s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20840 (13728 + 7112)
+Total Depth: 26228 (22888 + 3340)
+Time: 2.42656429996714s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20718 (13728 + 6990)
+Total Depth: 26472 (22888 + 3584)
+Time: 2.50068959989585s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20147 (13728 + 6419)
+Total Depth: 25906 (22888 + 3018)
+Time: 2.378858500160277s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20427 (13728 + 6699)
+Total Depth: 26272 (22888 + 3384)
+Time: 2.2975569998379797s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21418 (13728 + 7690)
+Total Depth: 26902 (22888 + 4014)
+Time: 2.3648930001072586s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20895 (13728 + 7167)
+Total Depth: 26784 (22888 + 3896)
+Time: 2.4292520999442786s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21106 (13728 + 7378)
+Total Depth: 26538 (22888 + 3650)
+Time: 2.477316299919039s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 19910 (13728 + 6182)
+Total Depth: 26224 (22888 + 3336)
+Time: 3.34529779991135s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21048 (13728 + 7320)
+Total Depth: 26976 (22888 + 4088)
+Time: 3.4863281999714673s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20834 (13728 + 7106)
+Total Depth: 26334 (22888 + 3446)
+Time: 3.7647893999237567s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20794 (13728 + 7066)
+Total Depth: 26722 (22888 + 3834)
+Time: 3.2353079000022262s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20630 (13728 + 6902)
+Total Depth: 26643 (22888 + 3755)
+Time: 3.2551229000091553s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20676 (13728 + 6948)
+Total Depth: 26554 (22888 + 3666)
+Time: 3.2304201999213547s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20626 (13728 + 6898)
+Total Depth: 26729 (22888 + 3841)
+Time: 3.4075382999144495s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21892 (13728 + 8164)
+Total Depth: 26539 (22888 + 3651)
+Time: 3.7420030999928713s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20549 (13728 + 6821)
+Total Depth: 26371 (22888 + 3483)
+Time: 3.4358385999221355s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20483 (13728 + 6755)
+Total Depth: 26010 (22888 + 3122)
+Time: 3.483706000028178s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20940 (13728 + 7212)
+Total Depth: 26621 (22888 + 3733)
+Time: 3.612696300027892s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20915 (13728 + 7187)
+Total Depth: 26713 (22888 + 3825)
+Time: 3.600641699973494s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21101 (13728 + 7373)
+Total Depth: 26428 (22888 + 3540)
+Time: 3.780868199886754s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21362 (13728 + 7634)
+Total Depth: 26850 (22888 + 3962)
+Time: 3.6451375000178814s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21289 (13728 + 7561)
+Total Depth: 26745 (22888 + 3857)
+Time: 3.6869638001080602s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20772 (13728 + 7044)
+Total Depth: 26586 (22888 + 3698)
+Time: 3.348188100149855s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21123 (13728 + 7395)
+Total Depth: 27047 (22888 + 4159)
+Time: 3.3861676000524312s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21233 (13728 + 7505)
+Total Depth: 26815 (22888 + 3927)
+Time: 3.363393299980089s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20410 (13728 + 6682)
+Total Depth: 26073 (22888 + 3185)
+Time: 3.1858564999420196s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21666 (13728 + 7938)
+Total Depth: 27139 (22888 + 4251)
+Time: 3.4493452000897378s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20840 (13728 + 7112)
+Total Depth: 26742 (22888 + 3854)
+Time: 3.371325100073591s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20874 (13728 + 7146)
+Total Depth: 26707 (22888 + 3819)
+Time: 3.259143100120127s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21683 (13728 + 7955)
+Total Depth: 27193 (22888 + 4305)
+Time: 3.4215653999708593s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20997 (13728 + 7269)
+Total Depth: 26378 (22888 + 3490)
+Time: 3.2828061999753118s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20881 (13728 + 7153)
+Total Depth: 26729 (22888 + 3841)
+Time: 3.324056399986148s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22204 (13728 + 8476)
+Total Depth: 27000 (22888 + 4112)
+Time: 5.319470299873501s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22373 (13728 + 8645)
+Total Depth: 26758 (22888 + 3870)
+Time: 5.289995800005272s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22364 (13728 + 8636)
+Total Depth: 27004 (22888 + 4116)
+Time: 5.550061700167134s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22974 (13728 + 9246)
+Total Depth: 27272 (22888 + 4384)
+Time: 5.432232999941334s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22636 (13728 + 8908)
+Total Depth: 26954 (22888 + 4066)
+Time: 5.632059299852699s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22945 (13728 + 9217)
+Total Depth: 26814 (22888 + 3926)
+Time: 5.543155400082469s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22282 (13728 + 8554)
+Total Depth: 27091 (22888 + 4203)
+Time: 5.396570600103587s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22757 (13728 + 9029)
+Total Depth: 27041 (22888 + 4153)
+Time: 5.302113000070676s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22508 (13728 + 8780)
+Total Depth: 26963 (22888 + 4075)
+Time: 5.389675100101158s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22569 (13728 + 8841)
+Total Depth: 26515 (22888 + 3627)
+Time: 5.279608499957249s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23110 (13728 + 9382)
+Total Depth: 27577 (22888 + 4689)
+Time: 5.459201500052586s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22627 (13728 + 8899)
+Total Depth: 27268 (22888 + 4380)
+Time: 5.967096099862829s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21864 (13728 + 8136)
+Total Depth: 27295 (22888 + 4407)
+Time: 5.354373800102621s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21617 (13728 + 7889)
+Total Depth: 26412 (22888 + 3524)
+Time: 5.362365999957547s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21617 (13728 + 7889)
+Total Depth: 26514 (22888 + 3626)
+Time: 5.751469499897212s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22128 (13728 + 8400)
+Total Depth: 27156 (22888 + 4268)
+Time: 5.599918000167236s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22291 (13728 + 8563)
+Total Depth: 26903 (22888 + 4015)
+Time: 5.664549899986014s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21599 (13728 + 7871)
+Total Depth: 26386 (22888 + 3498)
+Time: 5.566908000037074s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21293 (13728 + 7565)
+Total Depth: 26751 (22888 + 3863)
+Time: 5.621093499939889s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22298 (13728 + 8570)
+Total Depth: 27614 (22888 + 4726)
+Time: 5.753601199947298s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20772 (13728 + 7044)
+Total Depth: 26384 (22888 + 3496)
+Time: 4.915000600041822s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22358 (13728 + 8630)
+Total Depth: 27074 (22888 + 4186)
+Time: 5.540742299985141s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21308 (13728 + 7580)
+Total Depth: 26386 (22888 + 3498)
+Time: 5.226207299856469s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21712 (13728 + 7984)
+Total Depth: 26467 (22888 + 3579)
+Time: 5.3748247001785785s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21883 (13728 + 8155)
+Total Depth: 26433 (22888 + 3545)
+Time: 5.825076200067997s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21324 (13728 + 7596)
+Total Depth: 26510 (22888 + 3622)
+Time: 8.572289200033993s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21224 (13728 + 7496)
+Total Depth: 26444 (22888 + 3556)
+Time: 8.34017079998739s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20740 (13728 + 7012)
+Total Depth: 26075 (22888 + 3187)
+Time: 8.39678469998762s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21157 (13728 + 7429)
+Total Depth: 26533 (22888 + 3645)
+Time: 9.262239099945873s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21718 (13728 + 7990)
+Total Depth: 26486 (22888 + 3598)
+Time: 8.535631499951705s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23253 (13728 + 9525)
+Total Depth: 27409 (22888 + 4521)
+Time: 8.829916100017726s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21133 (13728 + 7405)
+Total Depth: 26629 (22888 + 3741)
+Time: 8.640725600067526s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21180 (13728 + 7452)
+Total Depth: 26712 (22888 + 3824)
+Time: 8.759899500058964s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21039 (13728 + 7311)
+Total Depth: 26626 (22888 + 3738)
+Time: 8.441680499818176s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21272 (13728 + 7544)
+Total Depth: 26292 (22888 + 3404)
+Time: 8.818858299870044s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22554 (13728 + 8826)
+Total Depth: 27140 (22888 + 4252)
+Time: 8.80022790003568s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22915 (13728 + 9187)
+Total Depth: 27241 (22888 + 4353)
+Time: 8.767644099891186s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21914 (13728 + 8186)
+Total Depth: 26464 (22888 + 3576)
+Time: 9.298210999928415s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20765 (13728 + 7037)
+Total Depth: 26542 (22888 + 3654)
+Time: 9.257562400074676s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20808 (13728 + 7080)
+Total Depth: 26286 (22888 + 3398)
+Time: 9.306053100153804s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 20869 (13728 + 7141)
+Total Depth: 26839 (22888 + 3951)
+Time: 9.042830200167373s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21218 (13728 + 7490)
+Total Depth: 26568 (22888 + 3680)
+Time: 8.97765210014768s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21690 (13728 + 7962)
+Total Depth: 26874 (22888 + 3986)
+Time: 8.971296899951994s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21796 (13728 + 8068)
+Total Depth: 27223 (22888 + 4335)
+Time: 9.438788900151849s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21802 (13728 + 8074)
+Total Depth: 27531 (22888 + 4643)
+Time: 8.312164000002667s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21182 (13728 + 7454)
+Total Depth: 26684 (22888 + 3796)
+Time: 9.785050099948421s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22285 (13728 + 8557)
+Total Depth: 27035 (22888 + 4147)
+Time: 9.34184250002727s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21778 (13728 + 8050)
+Total Depth: 26886 (22888 + 3998)
+Time: 8.945649200119078s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22410 (13728 + 8682)
+Total Depth: 27749 (22888 + 4861)
+Time: 9.563722300110385s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 21761 (13728 + 8033)
+Total Depth: 27117 (22888 + 4229)
+Time: 9.389703999971971s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22337 (13728 + 8609)
+Total Depth: 27037 (22888 + 4149)
+Time: 15.458970400039107s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22425 (13728 + 8697)
+Total Depth: 27120 (22888 + 4232)
+Time: 14.90566169982776s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22714 (13728 + 8986)
+Total Depth: 27001 (22888 + 4113)
+Time: 14.638258300023153s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22717 (13728 + 8989)
+Total Depth: 27068 (22888 + 4180)
+Time: 14.752643199870363s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23302 (13728 + 9574)
+Total Depth: 27227 (22888 + 4339)
+Time: 14.626212499802932s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22685 (13728 + 8957)
+Total Depth: 27304 (22888 + 4416)
+Time: 14.17550600017421s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23402 (13728 + 9674)
+Total Depth: 27433 (22888 + 4545)
+Time: 14.913848099997267s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23273 (13728 + 9545)
+Total Depth: 27113 (22888 + 4225)
+Time: 14.690280199982226s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22877 (13728 + 9149)
+Total Depth: 27179 (22888 + 4291)
+Time: 14.4610075999517s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23391 (13728 + 9663)
+Total Depth: 26949 (22888 + 4061)
+Time: 14.495770799927413s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22766 (13728 + 9038)
+Total Depth: 27518 (22888 + 4630)
+Time: 13.682633799966425s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22977 (13728 + 9249)
+Total Depth: 27412 (22888 + 4524)
+Time: 14.113254100084305s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23628 (13728 + 9900)
+Total Depth: 27556 (22888 + 4668)
+Time: 14.624104799935594s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22743 (13728 + 9015)
+Total Depth: 26999 (22888 + 4111)
+Time: 15.132527399808168s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23230 (13728 + 9502)
+Total Depth: 27117 (22888 + 4229)
+Time: 15.549347500083968s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23273 (13728 + 9545)
+Total Depth: 27445 (22888 + 4557)
+Time: 15.093675500014797s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22543 (13728 + 8815)
+Total Depth: 27127 (22888 + 4239)
+Time: 15.674402700038627s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22757 (13728 + 9029)
+Total Depth: 26995 (22888 + 4107)
+Time: 15.739027800038457s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22519 (13728 + 8791)
+Total Depth: 26902 (22888 + 4014)
+Time: 14.954343399964273s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22395 (13728 + 8667)
+Total Depth: 27237 (22888 + 4349)
+Time: 14.198977099964395s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 22995 (13728 + 9267)
+Total Depth: 27510 (22888 + 4622)
+Time: 14.270540199941024s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23004 (13728 + 9276)
+Total Depth: 27608 (22888 + 4720)
+Time: 14.505028499988839s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23606 (13728 + 9878)
+Total Depth: 27606 (22888 + 4718)
+Time: 14.953041800064966s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23682 (13728 + 9954)
+Total Depth: 27783 (22888 + 4895)
+Time: 15.410502600017935s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: False.
+Quadratic: True.
+
+Total 2-Gates: 23459 (13728 + 9731)
+Total Depth: 27020 (22888 + 4132)
+Time: 15.728729600086808s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20485 (13728 + 6757)
+Total Depth: 26396 (22888 + 3508)
+Time: 3.895380200119689s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21078 (13728 + 7350)
+Total Depth: 26695 (22888 + 3807)
+Time: 3.914926800178364s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21457 (13728 + 7729)
+Total Depth: 26945 (22888 + 4057)
+Time: 3.774504699977115s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20605 (13728 + 6877)
+Total Depth: 26696 (22888 + 3808)
+Time: 3.7408545000944287s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21120 (13728 + 7392)
+Total Depth: 26671 (22888 + 3783)
+Time: 3.5850845999084413s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21088 (13728 + 7360)
+Total Depth: 26726 (22888 + 3838)
+Time: 3.338729500072077s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21071 (13728 + 7343)
+Total Depth: 26744 (22888 + 3856)
+Time: 3.5775528999511153s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20726 (13728 + 6998)
+Total Depth: 26046 (22888 + 3158)
+Time: 3.616436499869451s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20591 (13728 + 6863)
+Total Depth: 26400 (22888 + 3512)
+Time: 3.618694799952209s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20280 (13728 + 6552)
+Total Depth: 26519 (22888 + 3631)
+Time: 3.358774699969217s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20904 (13728 + 7176)
+Total Depth: 25578 (22888 + 2690)
+Time: 3.6513099998701364s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20899 (13728 + 7171)
+Total Depth: 26851 (22888 + 3963)
+Time: 3.4893480997998267s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20841 (13728 + 7113)
+Total Depth: 26666 (22888 + 3778)
+Time: 3.737359399907291s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21131 (13728 + 7403)
+Total Depth: 26677 (22888 + 3789)
+Time: 3.819643400143832s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21850 (13728 + 8122)
+Total Depth: 26744 (22888 + 3856)
+Time: 3.6145178000442684s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20499 (13728 + 6771)
+Total Depth: 26414 (22888 + 3526)
+Time: 3.6940582001116127s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20201 (13728 + 6473)
+Total Depth: 26121 (22888 + 3233)
+Time: 3.604683900019154s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21135 (13728 + 7407)
+Total Depth: 26761 (22888 + 3873)
+Time: 3.6591237999964505s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21538 (13728 + 7810)
+Total Depth: 26596 (22888 + 3708)
+Time: 3.7139715999364853s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20942 (13728 + 7214)
+Total Depth: 25917 (22888 + 3029)
+Time: 4.031853700056672s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20522 (13728 + 6794)
+Total Depth: 26581 (22888 + 3693)
+Time: 3.698498599929735s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20695 (13728 + 6967)
+Total Depth: 26468 (22888 + 3580)
+Time: 3.7117508000228554s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20754 (13728 + 7026)
+Total Depth: 26615 (22888 + 3727)
+Time: 3.8557168999686837s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20876 (13728 + 7148)
+Total Depth: 26729 (22888 + 3841)
+Time: 3.9158451000694185s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21511 (13728 + 7783)
+Total Depth: 26166 (22888 + 3278)
+Time: 3.5864458000287414s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20671 (13728 + 6943)
+Total Depth: 26527 (22888 + 3639)
+Time: 5.241548400139436s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21131 (13728 + 7403)
+Total Depth: 26475 (22888 + 3587)
+Time: 5.0043687000870705s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20682 (13728 + 6954)
+Total Depth: 26279 (22888 + 3391)
+Time: 4.94517880002968s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20647 (13728 + 6919)
+Total Depth: 26357 (22888 + 3469)
+Time: 5.341344299959019s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20556 (13728 + 6828)
+Total Depth: 26578 (22888 + 3690)
+Time: 5.902369299903512s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20908 (13728 + 7180)
+Total Depth: 26399 (22888 + 3511)
+Time: 5.110466699814424s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20614 (13728 + 6886)
+Total Depth: 26454 (22888 + 3566)
+Time: 5.524886500090361s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20549 (13728 + 6821)
+Total Depth: 26144 (22888 + 3256)
+Time: 5.486535900039598s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20758 (13728 + 7030)
+Total Depth: 26487 (22888 + 3599)
+Time: 5.390444000018761s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 22544 (13728 + 8816)
+Total Depth: 26670 (22888 + 3782)
+Time: 5.559680400183424s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20307 (13728 + 6579)
+Total Depth: 26355 (22888 + 3467)
+Time: 5.723002600017935s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21153 (13728 + 7425)
+Total Depth: 26720 (22888 + 3832)
+Time: 5.950890799984336s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20944 (13728 + 7216)
+Total Depth: 26555 (22888 + 3667)
+Time: 5.854236799990758s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21010 (13728 + 7282)
+Total Depth: 26309 (22888 + 3421)
+Time: 5.287865799851716s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20581 (13728 + 6853)
+Total Depth: 26328 (22888 + 3440)
+Time: 5.419345000060275s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20433 (13728 + 6705)
+Total Depth: 26447 (22888 + 3559)
+Time: 5.534606499830261s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21007 (13728 + 7279)
+Total Depth: 25993 (22888 + 3105)
+Time: 5.299258599989116s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20494 (13728 + 6766)
+Total Depth: 26434 (22888 + 3546)
+Time: 5.674098699819297s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20717 (13728 + 6989)
+Total Depth: 26610 (22888 + 3722)
+Time: 4.835185699863359s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20904 (13728 + 7176)
+Total Depth: 26023 (22888 + 3135)
+Time: 5.18301310017705s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20767 (13728 + 7039)
+Total Depth: 26591 (22888 + 3703)
+Time: 5.135117399971932s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20858 (13728 + 7130)
+Total Depth: 25690 (22888 + 2802)
+Time: 4.930107499938458s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20708 (13728 + 6980)
+Total Depth: 26042 (22888 + 3154)
+Time: 5.063105599954724s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20873 (13728 + 7145)
+Total Depth: 26432 (22888 + 3544)
+Time: 5.418893900001422s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20951 (13728 + 7223)
+Total Depth: 26335 (22888 + 3447)
+Time: 4.933130499906838s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20616 (13728 + 6888)
+Total Depth: 26442 (22888 + 3554)
+Time: 7.206376800080761s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20548 (13728 + 6820)
+Total Depth: 26223 (22888 + 3335)
+Time: 7.433747299946845s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20793 (13728 + 7065)
+Total Depth: 26466 (22888 + 3578)
+Time: 7.622371200006455s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20962 (13728 + 7234)
+Total Depth: 26479 (22888 + 3591)
+Time: 7.435588599881157s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20353 (13728 + 6625)
+Total Depth: 26766 (22888 + 3878)
+Time: 8.126223400002345s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21211 (13728 + 7483)
+Total Depth: 26263 (22888 + 3375)
+Time: 7.472723100101575s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20791 (13728 + 7063)
+Total Depth: 26093 (22888 + 3205)
+Time: 7.677871899912134s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20913 (13728 + 7185)
+Total Depth: 26160 (22888 + 3272)
+Time: 7.512863599928096s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21147 (13728 + 7419)
+Total Depth: 26410 (22888 + 3522)
+Time: 7.671864800155163s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20437 (13728 + 6709)
+Total Depth: 26241 (22888 + 3353)
+Time: 8.676117300055921s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20430 (13728 + 6702)
+Total Depth: 26381 (22888 + 3493)
+Time: 8.931999900145456s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20669 (13728 + 6941)
+Total Depth: 26413 (22888 + 3525)
+Time: 8.376079299952835s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20567 (13728 + 6839)
+Total Depth: 26347 (22888 + 3459)
+Time: 8.767898499965668s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21004 (13728 + 7276)
+Total Depth: 26454 (22888 + 3566)
+Time: 8.637340199900791s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20967 (13728 + 7239)
+Total Depth: 26293 (22888 + 3405)
+Time: 7.924935200018808s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20894 (13728 + 7166)
+Total Depth: 26496 (22888 + 3608)
+Time: 8.048267300007865s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 19959 (13728 + 6231)
+Total Depth: 25926 (22888 + 3038)
+Time: 7.847884099930525s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21547 (13728 + 7819)
+Total Depth: 26923 (22888 + 4035)
+Time: 6.978607000084594s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21022 (13728 + 7294)
+Total Depth: 26894 (22888 + 4006)
+Time: 6.648612699937075s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20675 (13728 + 6947)
+Total Depth: 26418 (22888 + 3530)
+Time: 7.330918899970129s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20637 (13728 + 6909)
+Total Depth: 26651 (22888 + 3763)
+Time: 6.804013899993151s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20278 (13728 + 6550)
+Total Depth: 26215 (22888 + 3327)
+Time: 7.310247999848798s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20735 (13728 + 7007)
+Total Depth: 26476 (22888 + 3588)
+Time: 7.151878400007263s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21438 (13728 + 7710)
+Total Depth: 26610 (22888 + 3722)
+Time: 7.853437900077552s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20038 (13728 + 6310)
+Total Depth: 26439 (22888 + 3551)
+Time: 7.613363200100139s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20658 (13728 + 6930)
+Total Depth: 26375 (22888 + 3487)
+Time: 11.456438800087199s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20695 (13728 + 6967)
+Total Depth: 25948 (22888 + 3060)
+Time: 10.688283699797466s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20862 (13728 + 7134)
+Total Depth: 26294 (22888 + 3406)
+Time: 11.42355479998514s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20980 (13728 + 7252)
+Total Depth: 26411 (22888 + 3523)
+Time: 12.33202419988811s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20480 (13728 + 6752)
+Total Depth: 26246 (22888 + 3358)
+Time: 10.79340140009299s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21176 (13728 + 7448)
+Total Depth: 26508 (22888 + 3620)
+Time: 10.631861099973321s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21243 (13728 + 7515)
+Total Depth: 26110 (22888 + 3222)
+Time: 10.531987600028515s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20626 (13728 + 6898)
+Total Depth: 26244 (22888 + 3356)
+Time: 10.08738370006904s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20091 (13728 + 6363)
+Total Depth: 25469 (22888 + 2581)
+Time: 10.707976900041103s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20272 (13728 + 6544)
+Total Depth: 26379 (22888 + 3491)
+Time: 11.01869640010409s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20746 (13728 + 7018)
+Total Depth: 25754 (22888 + 2866)
+Time: 10.487491199979559s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 19529 (13728 + 5801)
+Total Depth: 26051 (22888 + 3163)
+Time: 10.557063999818638s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20874 (13728 + 7146)
+Total Depth: 26489 (22888 + 3601)
+Time: 10.787944999989122s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20440 (13728 + 6712)
+Total Depth: 25742 (22888 + 2854)
+Time: 10.60432320018299s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 22031 (13728 + 8303)
+Total Depth: 26871 (22888 + 3983)
+Time: 10.800239500124007s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 19196 (13728 + 5468)
+Total Depth: 25666 (22888 + 2778)
+Time: 9.767411300214007s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20680 (13728 + 6952)
+Total Depth: 26651 (22888 + 3763)
+Time: 10.816601699916646s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20756 (13728 + 7028)
+Total Depth: 26031 (22888 + 3143)
+Time: 11.617736999876797s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20589 (13728 + 6861)
+Total Depth: 26359 (22888 + 3471)
+Time: 11.743172999937087s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20492 (13728 + 6764)
+Total Depth: 26543 (22888 + 3655)
+Time: 10.705568599980325s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20192 (13728 + 6464)
+Total Depth: 26349 (22888 + 3461)
+Time: 10.905592999886721s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20285 (13728 + 6557)
+Total Depth: 26021 (22888 + 3133)
+Time: 10.882283099927008s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20457 (13728 + 6729)
+Total Depth: 26419 (22888 + 3531)
+Time: 10.223912600195035s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20767 (13728 + 7039)
+Total Depth: 26282 (22888 + 3394)
+Time: 10.494850100018084s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20664 (13728 + 6936)
+Total Depth: 26325 (22888 + 3437)
+Time: 11.472326700109988s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20856 (13728 + 7128)
+Total Depth: 26257 (22888 + 3369)
+Time: 16.51574130007066s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20346 (13728 + 6618)
+Total Depth: 25911 (22888 + 3023)
+Time: 16.716230399906635s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21097 (13728 + 7369)
+Total Depth: 26195 (22888 + 3307)
+Time: 16.95896130008623s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20639 (13728 + 6911)
+Total Depth: 26642 (22888 + 3754)
+Time: 16.911187499994412s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21228 (13728 + 7500)
+Total Depth: 25683 (22888 + 2795)
+Time: 17.97531419992447s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20446 (13728 + 6718)
+Total Depth: 26333 (22888 + 3445)
+Time: 15.754377800039947s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 19910 (13728 + 6182)
+Total Depth: 25424 (22888 + 2536)
+Time: 16.186271499842405s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20880 (13728 + 7152)
+Total Depth: 26482 (22888 + 3594)
+Time: 16.744209100026637s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20945 (13728 + 7217)
+Total Depth: 26595 (22888 + 3707)
+Time: 16.32883319980465s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20684 (13728 + 6956)
+Total Depth: 25883 (22888 + 2995)
+Time: 16.674220100045204s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20109 (13728 + 6381)
+Total Depth: 25508 (22888 + 2620)
+Time: 15.374642600072548s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 19799 (13728 + 6071)
+Total Depth: 25578 (22888 + 2690)
+Time: 15.983328399946913s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20798 (13728 + 7070)
+Total Depth: 26583 (22888 + 3695)
+Time: 16.004883400164545s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20462 (13728 + 6734)
+Total Depth: 26357 (22888 + 3469)
+Time: 15.960033300099894s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21722 (13728 + 7994)
+Total Depth: 26726 (22888 + 3838)
+Time: 16.618731199996546s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20726 (13728 + 6998)
+Total Depth: 26276 (22888 + 3388)
+Time: 16.00919510005042s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21066 (13728 + 7338)
+Total Depth: 26377 (22888 + 3489)
+Time: 15.909951699897647s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20621 (13728 + 6893)
+Total Depth: 25888 (22888 + 3000)
+Time: 15.841274699894711s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21406 (13728 + 7678)
+Total Depth: 26403 (22888 + 3515)
+Time: 16.9751408000011s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21152 (13728 + 7424)
+Total Depth: 25448 (22888 + 2560)
+Time: 17.883707399945706s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20192 (13728 + 6464)
+Total Depth: 26084 (22888 + 3196)
+Time: 15.56133980001323s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20514 (13728 + 6786)
+Total Depth: 25913 (22888 + 3025)
+Time: 16.108627300010994s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21329 (13728 + 7601)
+Total Depth: 26017 (22888 + 3129)
+Time: 16.548187900101766s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21354 (13728 + 7626)
+Total Depth: 26090 (22888 + 3202)
+Time: 17.097788599785417s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21044 (13728 + 7316)
+Total Depth: 26155 (22888 + 3267)
+Time: 16.385676600039005s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20176 (13728 + 6448)
+Total Depth: 25975 (22888 + 3087)
+Time: 26.009560300037265s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 19447 (13728 + 5719)
+Total Depth: 25804 (22888 + 2916)
+Time: 25.617356800008565s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20847 (13728 + 7119)
+Total Depth: 26220 (22888 + 3332)
+Time: 25.202270899899304s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20317 (13728 + 6589)
+Total Depth: 25640 (22888 + 2752)
+Time: 27.192768399836496s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20827 (13728 + 7099)
+Total Depth: 25509 (22888 + 2621)
+Time: 25.753348799888045s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20259 (13728 + 6531)
+Total Depth: 25970 (22888 + 3082)
+Time: 26.14345549978316s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21348 (13728 + 7620)
+Total Depth: 26632 (22888 + 3744)
+Time: 24.886984399985522s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20967 (13728 + 7239)
+Total Depth: 26344 (22888 + 3456)
+Time: 25.434322100132704s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20603 (13728 + 6875)
+Total Depth: 26260 (22888 + 3372)
+Time: 26.437253799987957s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21540 (13728 + 7812)
+Total Depth: 26318 (22888 + 3430)
+Time: 25.913032799959183s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21241 (13728 + 7513)
+Total Depth: 26500 (22888 + 3612)
+Time: 25.54100829991512s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21552 (13728 + 7824)
+Total Depth: 26740 (22888 + 3852)
+Time: 25.203279699897394s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20833 (13728 + 7105)
+Total Depth: 26568 (22888 + 3680)
+Time: 25.2997981000226s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20935 (13728 + 7207)
+Total Depth: 26173 (22888 + 3285)
+Time: 26.66521480004303s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21082 (13728 + 7354)
+Total Depth: 26577 (22888 + 3689)
+Time: 27.43426700006239s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21073 (13728 + 7345)
+Total Depth: 26444 (22888 + 3556)
+Time: 25.14681540010497s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20793 (13728 + 7065)
+Total Depth: 26376 (22888 + 3488)
+Time: 25.648498099995777s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20302 (13728 + 6574)
+Total Depth: 25769 (22888 + 2881)
+Time: 26.79747820016928s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 22317 (13728 + 8589)
+Total Depth: 26769 (22888 + 3881)
+Time: 26.485949599882588s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21357 (13728 + 7629)
+Total Depth: 25791 (22888 + 2903)
+Time: 26.21086880005896s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20651 (13728 + 6923)
+Total Depth: 26107 (22888 + 3219)
+Time: 24.767617200035602s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20625 (13728 + 6897)
+Total Depth: 25948 (22888 + 3060)
+Time: 25.309370500035584s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21183 (13728 + 7455)
+Total Depth: 25817 (22888 + 2929)
+Time: 26.14495199988596s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20845 (13728 + 7117)
+Total Depth: 26172 (22888 + 3284)
+Time: 26.30949330003932s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20606 (13728 + 6878)
+Total Depth: 26219 (22888 + 3331)
+Time: 25.311322399880737s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 19793 (13728 + 6065)
+Total Depth: 25612 (22888 + 2724)
+Time: 42.37021480011754s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20321 (13728 + 6593)
+Total Depth: 26137 (22888 + 3249)
+Time: 39.23254860006273s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20811 (13728 + 7083)
+Total Depth: 26162 (22888 + 3274)
+Time: 39.94631180004217s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20636 (13728 + 6908)
+Total Depth: 26630 (22888 + 3742)
+Time: 41.20822490006685s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21310 (13728 + 7582)
+Total Depth: 26553 (22888 + 3665)
+Time: 38.512172900140285s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20990 (13728 + 7262)
+Total Depth: 26511 (22888 + 3623)
+Time: 40.748499599983916s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20899 (13728 + 7171)
+Total Depth: 25864 (22888 + 2976)
+Time: 39.35720630013384s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20824 (13728 + 7096)
+Total Depth: 26072 (22888 + 3184)
+Time: 40.5314609000925s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20546 (13728 + 6818)
+Total Depth: 26261 (22888 + 3373)
+Time: 37.54332119994797s
+Lookahead: 12.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20607 (13728 + 6879)
+Total Depth: 25916 (22888 + 3028)
+Time: 37.853018100140616s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20925 (13728 + 7197)
+Total Depth: 26532 (22888 + 3644)
+Time: 38.868729799985886s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20829 (13728 + 7101)
+Total Depth: 25713 (22888 + 2825)
+Time: 41.43829580000602s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20749 (13728 + 7021)
+Total Depth: 26070 (22888 + 3182)
+Time: 38.53309309994802s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20680 (13728 + 6952)
+Total Depth: 26218 (22888 + 3330)
+Time: 39.038328799884766s
+Lookahead: 12.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21449 (13728 + 7721)
+Total Depth: 26300 (22888 + 3412)
+Time: 40.668526499997824s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20830 (13728 + 7102)
+Total Depth: 26198 (22888 + 3310)
+Time: 38.317365100141615s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20371 (13728 + 6643)
+Total Depth: 25831 (22888 + 2943)
+Time: 38.48597599985078s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20375 (13728 + 6647)
+Total Depth: 25855 (22888 + 2967)
+Time: 39.23450260004029s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20800 (13728 + 7072)
+Total Depth: 25909 (22888 + 3021)
+Time: 40.09745969995856s
+Lookahead: 12.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21379 (13728 + 7651)
+Total Depth: 25817 (22888 + 2929)
+Time: 41.279608899960294s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21190 (13728 + 7462)
+Total Depth: 26411 (22888 + 3523)
+Time: 43.28577350010164s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20949 (13728 + 7221)
+Total Depth: 25825 (22888 + 2937)
+Time: 39.8846972999163s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20668 (13728 + 6940)
+Total Depth: 26262 (22888 + 3374)
+Time: 41.74383490020409s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 20887 (13728 + 7159)
+Total Depth: 26167 (22888 + 3279)
+Time: 42.71336120017804s
+Lookahead: 12.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: False.
+
+Total 2-Gates: 21114 (13728 + 7386)
+Total Depth: 26121 (22888 + 3233)
+Time: 42.84611210017465s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21098 (13728 + 7370)
+Total Depth: 26743 (22888 + 3855)
+Time: 3.206232399912551s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20804 (13728 + 7076)
+Total Depth: 26493 (22888 + 3605)
+Time: 3.3837846000678837s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20550 (13728 + 6822)
+Total Depth: 26385 (22888 + 3497)
+Time: 3.78979599988088s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21113 (13728 + 7385)
+Total Depth: 25497 (22888 + 2609)
+Time: 3.4481758000329137s
+Lookahead: 6.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20698 (13728 + 6970)
+Total Depth: 26486 (22888 + 3598)
+Time: 3.376981900073588s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20578 (13728 + 6850)
+Total Depth: 26547 (22888 + 3659)
+Time: 3.2632585999090225s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20635 (13728 + 6907)
+Total Depth: 26381 (22888 + 3493)
+Time: 3.2307194999884814s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20589 (13728 + 6861)
+Total Depth: 26319 (22888 + 3431)
+Time: 3.4833116999361664s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20559 (13728 + 6831)
+Total Depth: 25743 (22888 + 2855)
+Time: 3.449769299943s
+Lookahead: 6.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21026 (13728 + 7298)
+Total Depth: 26753 (22888 + 3865)
+Time: 3.1768443998880684s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20300 (13728 + 6572)
+Total Depth: 25430 (22888 + 2542)
+Time: 3.250865900190547s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21493 (13728 + 7765)
+Total Depth: 26965 (22888 + 4077)
+Time: 3.362011299934238s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20816 (13728 + 7088)
+Total Depth: 26581 (22888 + 3693)
+Time: 3.4533585000317544s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21030 (13728 + 7302)
+Total Depth: 27055 (22888 + 4167)
+Time: 3.2547848999965936s
+Lookahead: 6.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21508 (13728 + 7780)
+Total Depth: 26950 (22888 + 4062)
+Time: 3.3106400999240577s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20173 (13728 + 6445)
+Total Depth: 26341 (22888 + 3453)
+Time: 3.1608134999405593s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20696 (13728 + 6968)
+Total Depth: 26515 (22888 + 3627)
+Time: 3.798560399794951s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20805 (13728 + 7077)
+Total Depth: 26776 (22888 + 3888)
+Time: 3.478344399947673s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20614 (13728 + 6886)
+Total Depth: 25920 (22888 + 3032)
+Time: 3.5045851999893785s
+Lookahead: 6.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21982 (13728 + 8254)
+Total Depth: 27083 (22888 + 4195)
+Time: 3.810306200059131s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20344 (13728 + 6616)
+Total Depth: 26683 (22888 + 3795)
+Time: 3.377099699806422s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20296 (13728 + 6568)
+Total Depth: 26343 (22888 + 3455)
+Time: 3.740013800095767s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20104 (13728 + 6376)
+Total Depth: 26463 (22888 + 3575)
+Time: 3.4889278998598456s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21058 (13728 + 7330)
+Total Depth: 26829 (22888 + 3941)
+Time: 3.5973714001011103s
+Lookahead: 6.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21367 (13728 + 7639)
+Total Depth: 26443 (22888 + 3555)
+Time: 3.298226999817416s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20714 (13728 + 6986)
+Total Depth: 25589 (22888 + 2701)
+Time: 4.86046430002898s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21007 (13728 + 7279)
+Total Depth: 26763 (22888 + 3875)
+Time: 4.3889814000576735s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21266 (13728 + 7538)
+Total Depth: 26548 (22888 + 3660)
+Time: 5.320016900077462s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21835 (13728 + 8107)
+Total Depth: 26725 (22888 + 3837)
+Time: 5.58406879985705s
+Lookahead: 7.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20364 (13728 + 6636)
+Total Depth: 25786 (22888 + 2898)
+Time: 4.413959800032899s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20140 (13728 + 6412)
+Total Depth: 26525 (22888 + 3637)
+Time: 4.367237399797887s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20344 (13728 + 6616)
+Total Depth: 26452 (22888 + 3564)
+Time: 4.671266899909824s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20853 (13728 + 7125)
+Total Depth: 26844 (22888 + 3956)
+Time: 4.727636900031939s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21011 (13728 + 7283)
+Total Depth: 26767 (22888 + 3879)
+Time: 4.8527613000478595s
+Lookahead: 7.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20310 (13728 + 6582)
+Total Depth: 26259 (22888 + 3371)
+Time: 4.78724900004454s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20133 (13728 + 6405)
+Total Depth: 26365 (22888 + 3477)
+Time: 4.791942600160837s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20483 (13728 + 6755)
+Total Depth: 26333 (22888 + 3445)
+Time: 4.828460100106895s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20468 (13728 + 6740)
+Total Depth: 26150 (22888 + 3262)
+Time: 4.9824103999417275s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20724 (13728 + 6996)
+Total Depth: 26562 (22888 + 3674)
+Time: 4.660164600005373s
+Lookahead: 7.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21149 (13728 + 7421)
+Total Depth: 26778 (22888 + 3890)
+Time: 4.7279169000685215s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20683 (13728 + 6955)
+Total Depth: 26940 (22888 + 4052)
+Time: 4.5244870998431s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20098 (13728 + 6370)
+Total Depth: 26088 (22888 + 3200)
+Time: 4.527647699927911s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20973 (13728 + 7245)
+Total Depth: 26575 (22888 + 3687)
+Time: 4.567542799981311s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21063 (13728 + 7335)
+Total Depth: 26397 (22888 + 3509)
+Time: 5.108024700079113s
+Lookahead: 7.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21180 (13728 + 7452)
+Total Depth: 26901 (22888 + 4013)
+Time: 5.312269400106743s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20421 (13728 + 6693)
+Total Depth: 26270 (22888 + 3382)
+Time: 4.705863199895248s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20909 (13728 + 7181)
+Total Depth: 26806 (22888 + 3918)
+Time: 4.7676690998487175s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20527 (13728 + 6799)
+Total Depth: 26878 (22888 + 3990)
+Time: 4.787169100018218s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20782 (13728 + 7054)
+Total Depth: 26711 (22888 + 3823)
+Time: 4.52832749998197s
+Lookahead: 7.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21068 (13728 + 7340)
+Total Depth: 26836 (22888 + 3948)
+Time: 4.904476399999112s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20608 (13728 + 6880)
+Total Depth: 26788 (22888 + 3900)
+Time: 6.933447299990803s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20846 (13728 + 7118)
+Total Depth: 26487 (22888 + 3599)
+Time: 7.0886617000214756s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21335 (13728 + 7607)
+Total Depth: 26522 (22888 + 3634)
+Time: 7.302455099998042s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20983 (13728 + 7255)
+Total Depth: 26940 (22888 + 4052)
+Time: 7.012532299850136s
+Lookahead: 8.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20762 (13728 + 7034)
+Total Depth: 26532 (22888 + 3644)
+Time: 7.369251399999484s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20703 (13728 + 6975)
+Total Depth: 26755 (22888 + 3867)
+Time: 6.550735200056806s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20601 (13728 + 6873)
+Total Depth: 26760 (22888 + 3872)
+Time: 6.730506099993363s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20816 (13728 + 7088)
+Total Depth: 26738 (22888 + 3850)
+Time: 7.050196800148115s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21428 (13728 + 7700)
+Total Depth: 26125 (22888 + 3237)
+Time: 6.8021631999872625s
+Lookahead: 8.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21126 (13728 + 7398)
+Total Depth: 26952 (22888 + 4064)
+Time: 6.640960699878633s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20806 (13728 + 7078)
+Total Depth: 27035 (22888 + 4147)
+Time: 6.939185400027782s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20565 (13728 + 6837)
+Total Depth: 26566 (22888 + 3678)
+Time: 6.865294999908656s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21330 (13728 + 7602)
+Total Depth: 26937 (22888 + 4049)
+Time: 6.986853200010955s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20796 (13728 + 7068)
+Total Depth: 26668 (22888 + 3780)
+Time: 7.566025000065565s
+Lookahead: 8.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20398 (13728 + 6670)
+Total Depth: 26144 (22888 + 3256)
+Time: 6.757184399990365s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20765 (13728 + 7037)
+Total Depth: 26600 (22888 + 3712)
+Time: 6.468485000077635s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21058 (13728 + 7330)
+Total Depth: 26922 (22888 + 4034)
+Time: 6.758455300005153s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20860 (13728 + 7132)
+Total Depth: 26977 (22888 + 4089)
+Time: 6.780578699894249s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21403 (13728 + 7675)
+Total Depth: 26985 (22888 + 4097)
+Time: 6.913928299909458s
+Lookahead: 8.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21477 (13728 + 7749)
+Total Depth: 26792 (22888 + 3904)
+Time: 6.80607429984957s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20826 (13728 + 7098)
+Total Depth: 26360 (22888 + 3472)
+Time: 7.272539099911228s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20384 (13728 + 6656)
+Total Depth: 25926 (22888 + 3038)
+Time: 6.6694879999849945s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21131 (13728 + 7403)
+Total Depth: 26244 (22888 + 3356)
+Time: 7.557657399913296s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21502 (13728 + 7774)
+Total Depth: 27376 (22888 + 4488)
+Time: 6.994312099879608s
+Lookahead: 8.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21273 (13728 + 7545)
+Total Depth: 27028 (22888 + 4140)
+Time: 7.1950766001828015s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21052 (13728 + 7324)
+Total Depth: 26984 (22888 + 4096)
+Time: 9.750386900035664s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20536 (13728 + 6808)
+Total Depth: 26458 (22888 + 3570)
+Time: 10.785015400033444s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21587 (13728 + 7859)
+Total Depth: 26819 (22888 + 3931)
+Time: 10.92360830004327s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20706 (13728 + 6978)
+Total Depth: 26441 (22888 + 3553)
+Time: 10.57617440004833s
+Lookahead: 9.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21706 (13728 + 7978)
+Total Depth: 26906 (22888 + 4018)
+Time: 11.088730199960992s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20422 (13728 + 6694)
+Total Depth: 26690 (22888 + 3802)
+Time: 10.253297400195152s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21447 (13728 + 7719)
+Total Depth: 26997 (22888 + 4109)
+Time: 10.920838100137189s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21283 (13728 + 7555)
+Total Depth: 27030 (22888 + 4142)
+Time: 11.29465420008637s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20683 (13728 + 6955)
+Total Depth: 26095 (22888 + 3207)
+Time: 10.468630699906498s
+Lookahead: 9.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20665 (13728 + 6937)
+Total Depth: 26942 (22888 + 4054)
+Time: 10.386129799997434s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20700 (13728 + 6972)
+Total Depth: 26883 (22888 + 3995)
+Time: 10.725285100052133s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20876 (13728 + 7148)
+Total Depth: 26720 (22888 + 3832)
+Time: 10.738432600162923s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20702 (13728 + 6974)
+Total Depth: 26609 (22888 + 3721)
+Time: 10.688397300196812s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21356 (13728 + 7628)
+Total Depth: 27055 (22888 + 4167)
+Time: 12.076118200086057s
+Lookahead: 9.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21109 (13728 + 7381)
+Total Depth: 26590 (22888 + 3702)
+Time: 12.134263799991459s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20927 (13728 + 7199)
+Total Depth: 26616 (22888 + 3728)
+Time: 11.32171620009467s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21025 (13728 + 7297)
+Total Depth: 26782 (22888 + 3894)
+Time: 10.846683799987659s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20985 (13728 + 7257)
+Total Depth: 26886 (22888 + 3998)
+Time: 11.009270099923015s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21060 (13728 + 7332)
+Total Depth: 26722 (22888 + 3834)
+Time: 10.199402400059626s
+Lookahead: 9.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21689 (13728 + 7961)
+Total Depth: 27077 (22888 + 4189)
+Time: 11.519095099996775s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21680 (13728 + 7952)
+Total Depth: 27007 (22888 + 4119)
+Time: 11.537982400041074s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21528 (13728 + 7800)
+Total Depth: 27107 (22888 + 4219)
+Time: 11.101450300076976s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21733 (13728 + 8005)
+Total Depth: 27195 (22888 + 4307)
+Time: 12.63935329997912s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21152 (13728 + 7424)
+Total Depth: 26672 (22888 + 3784)
+Time: 11.023244899930432s
+Lookahead: 9.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20982 (13728 + 7254)
+Total Depth: 26866 (22888 + 3978)
+Time: 10.41245670011267s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22275 (13728 + 8547)
+Total Depth: 26981 (22888 + 4093)
+Time: 17.338585500139743s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22565 (13728 + 8837)
+Total Depth: 26880 (22888 + 3992)
+Time: 18.925488400040194s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22636 (13728 + 8908)
+Total Depth: 26692 (22888 + 3804)
+Time: 19.002138000214472s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20159 (13728 + 6431)
+Total Depth: 26104 (22888 + 3216)
+Time: 18.38471980020404s
+Lookahead: 10.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20586 (13728 + 6858)
+Total Depth: 26500 (22888 + 3612)
+Time: 18.41872139996849s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22279 (13728 + 8551)
+Total Depth: 26844 (22888 + 3956)
+Time: 18.138715600129217s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22678 (13728 + 8950)
+Total Depth: 27070 (22888 + 4182)
+Time: 17.815565600059927s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22387 (13728 + 8659)
+Total Depth: 26980 (22888 + 4092)
+Time: 18.296563300071284s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22556 (13728 + 8828)
+Total Depth: 26778 (22888 + 3890)
+Time: 18.004474099958315s
+Lookahead: 10.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20760 (13728 + 7032)
+Total Depth: 26589 (22888 + 3701)
+Time: 18.124818099895492s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22955 (13728 + 9227)
+Total Depth: 27481 (22888 + 4593)
+Time: 17.82224559993483s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22228 (13728 + 8500)
+Total Depth: 27028 (22888 + 4140)
+Time: 18.972564599942416s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21284 (13728 + 7556)
+Total Depth: 26932 (22888 + 4044)
+Time: 17.785281400196254s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21536 (13728 + 7808)
+Total Depth: 27173 (22888 + 4285)
+Time: 16.495409600203857s
+Lookahead: 10.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21513 (13728 + 7785)
+Total Depth: 26561 (22888 + 3673)
+Time: 17.074957499979064s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22474 (13728 + 8746)
+Total Depth: 27363 (22888 + 4475)
+Time: 17.54715760005638s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22695 (13728 + 8967)
+Total Depth: 27168 (22888 + 4280)
+Time: 17.983115600189194s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21469 (13728 + 7741)
+Total Depth: 26564 (22888 + 3676)
+Time: 16.757676200009882s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20970 (13728 + 7242)
+Total Depth: 26487 (22888 + 3599)
+Time: 16.35401350003667s
+Lookahead: 10.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21268 (13728 + 7540)
+Total Depth: 26880 (22888 + 3992)
+Time: 16.635994700016454s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20855 (13728 + 7127)
+Total Depth: 26601 (22888 + 3713)
+Time: 17.47220029984601s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22650 (13728 + 8922)
+Total Depth: 27196 (22888 + 4308)
+Time: 19.42205490008928s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22404 (13728 + 8676)
+Total Depth: 27306 (22888 + 4418)
+Time: 18.19431359996088s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21493 (13728 + 7765)
+Total Depth: 26834 (22888 + 3946)
+Time: 17.89585560001433s
+Lookahead: 10.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21852 (13728 + 8124)
+Total Depth: 27217 (22888 + 4329)
+Time: 19.16548449988477s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20235 (13728 + 6507)
+Total Depth: 26567 (22888 + 3679)
+Time: 27.302031200146303s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20042 (13728 + 6314)
+Total Depth: 26042 (22888 + 3154)
+Time: 25.082885099807754s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20193 (13728 + 6465)
+Total Depth: 26508 (22888 + 3620)
+Time: 25.32929509994574s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21120 (13728 + 7392)
+Total Depth: 26532 (22888 + 3644)
+Time: 26.505845800042152s
+Lookahead: 11.
+Weight: 0.45.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20752 (13728 + 7024)
+Total Depth: 26589 (22888 + 3701)
+Time: 27.22872030013241s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22388 (13728 + 8660)
+Total Depth: 27447 (22888 + 4559)
+Time: 29.21330690011382s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 20897 (13728 + 7169)
+Total Depth: 26739 (22888 + 3851)
+Time: 26.633255599997938s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21173 (13728 + 7445)
+Total Depth: 26532 (22888 + 3644)
+Time: 26.417719200020656s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21169 (13728 + 7441)
+Total Depth: 26282 (22888 + 3394)
+Time: 27.403443899936974s
+Lookahead: 11.
+Weight: 0.5.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21361 (13728 + 7633)
+Total Depth: 26866 (22888 + 3978)
+Time: 26.907649799948558s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22822 (13728 + 9094)
+Total Depth: 27455 (22888 + 4567)
+Time: 26.39918900001794s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 23166 (13728 + 9438)
+Total Depth: 27776 (22888 + 4888)
+Time: 27.626140099950135s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21351 (13728 + 7623)
+Total Depth: 27146 (22888 + 4258)
+Time: 26.282810400007293s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21699 (13728 + 7971)
+Total Depth: 26600 (22888 + 3712)
+Time: 27.007708499906585s
+Lookahead: 11.
+Weight: 0.55.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21564 (13728 + 7836)
+Total Depth: 26329 (22888 + 3441)
+Time: 29.879248699871823s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21837 (13728 + 8109)
+Total Depth: 27112 (22888 + 4224)
+Time: 27.626668700017035s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21453 (13728 + 7725)
+Total Depth: 27036 (22888 + 4148)
+Time: 28.785267600091174s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22088 (13728 + 8360)
+Total Depth: 27033 (22888 + 4145)
+Time: 28.04068009997718s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21914 (13728 + 8186)
+Total Depth: 27440 (22888 + 4552)
+Time: 28.654302900191396s
+Lookahead: 11.
+Weight: 0.65.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22061 (13728 + 8333)
+Total Depth: 27422 (22888 + 4534)
+Time: 26.786808599950746s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21703 (13728 + 7975)
+Total Depth: 27116 (22888 + 4228)
+Time: 27.406595199834555s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 23242 (13728 + 9514)
+Total Depth: 27838 (22888 + 4950)
+Time: 28.749035299988464s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21091 (13728 + 7363)
+Total Depth: 26878 (22888 + 3990)
+Time: 26.37183060008101s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.002.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21868 (13728 + 8140)
+Total Depth: 27248 (22888 + 4360)
+Time: 26.418069400126114s
+Lookahead: 11.
+Weight: 0.75.
+Decay: 0.003.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 21216 (13728 + 7488)
+Total Depth: 26689 (22888 + 3801)
+Time: 26.923115300014615s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0008.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22529 (13728 + 8801)
+Total Depth: 26940 (22888 + 4052)
+Time: 43.904496299801394s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.001.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+
+Total 2-Gates: 22828 (13728 + 9100)
+Total Depth: 26996 (22888 + 4108)
+Time: 42.65117800002918s
+Lookahead: 12.
+Weight: 0.45.
+Decay: 0.0015.
+PreventiveCancel: True.
+ThreeFold: True.
+Quadratic: True.
+

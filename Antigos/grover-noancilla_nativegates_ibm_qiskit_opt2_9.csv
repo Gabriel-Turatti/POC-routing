@@ -1,0 +1,3 @@
+routing_method,n_qubits,depth,level3_cxs,level3_depth,level3_time
+sabre,9,22888,[22196],25212,[43.54203677177429]
+NASSCSwap,9,22888,[17692],38763,[93.75892400741577]
