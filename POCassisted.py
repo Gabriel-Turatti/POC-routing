@@ -3,7 +3,7 @@ import re
 import copy
 import random
 import pygame
-
+import sys
 
 displayW = 1600
 displayH = 900
@@ -271,6 +271,7 @@ class DAGCircuit():
         self.indexplace = 0
 
         self.nodeShift = 0
+        self.listSeeds = []
 
     def configurate(self, D, params):
         self.lookAhead = params["Lookahead"]
@@ -792,7 +793,6 @@ class DAGCircuit():
         #     print("PROHIBITED!")
 
 
-
         self.front.remove(node)
         if not node.adapted:
             self.adaptedNodes.append(node)
@@ -804,9 +804,13 @@ class DAGCircuit():
             for nodePrevious in nodeNext.previous:
                 if not nodePrevious.adapted:
                     include = False
-            if include:
+            if include and nodeNext not in self.front:
                 self.front.append(nodeNext)
                 self.addFront(nodeNext)
+                # if len(nodeNext.targets) == 1: # Comment this part if you wanna get the beautiful perfect seed where 3692 is possible.
+                #     nodeNext.adaptedTargets.append(self.M[nodeNext.targets[0]])
+                #     self.AdaptedGates += 1
+                #     self.resolveNode(nodeNext)
 
 
         # for i in range(len(node.targets)):
@@ -845,9 +849,9 @@ class DAGCircuit():
             temp2 = minindex
             while temp > 0 and temp2 < maxindex:
                 node = self.nodes[temp2]
-                if node not in self.front:
+                if node not in self.front and len(node.targets) > 1:
                     nodes.append(node)
-                temp -= 1
+                    temp -= 1
                 temp2 += 1
 
 
@@ -909,7 +913,7 @@ class DAGCircuit():
             # return self.eval2(layer, qd)
             return self.deepEval2(layer, self.params["SuperLookahead"], qd)
         else:
-            return self.eval(qd)
+            # return self.eval(qd)
             return self.eval2(layer, qd)
     def eval(self, qd):
         priceF = 0
@@ -971,7 +975,6 @@ class DAGCircuit():
 
 
 
-
         return (priceE + priceF)
     def deepEval(self, layer, qd, qubits, sizeF, sizeE): # Layers ahead, qd=quadratic or not, qubits = Alive qubits that can still be manipulated.
         if layer == []:
@@ -1015,8 +1018,8 @@ class DAGCircuit():
 
 
         if superlook <= 0:
-            return self.eval()
-            # return self.eval2(layer, qd)
+            # return self.eval(qd)
+            return self.eval2(layer, qd)
         else:
             pos = layer[0]
             node = self.nodes[pos]
@@ -1076,33 +1079,35 @@ class DAGCircuit():
 
                 return record
             else:
-                costa = 0
-                costb = 0
                 layer.pop(0)
-
-                node.adapted = True
-                temp = [node]
-                for node2 in node.next:
-                    for prev in node2.previous:
-                        if len(prev.targets) == 2 and not node.adapted:
-                            break
-                    else:
-                        temp.append(node2)
-                        node2.front = True
+                if layer == []:
+                    return 0
 
 
+                tempA = []
+                tempF = []
+                if not node.adapted:
+                    node.adapted = True
+                    tempA.append(node)
 
-                costa += self.deepEval2(copy.deepcopy(layer), superlook-1, qd)
+                node2 = self.nodes[layer[0]]
+                if not node2.front:
+                    node2.front = True
+                    tempF.append(node2)
+
+
+
+
+                costa = self.deepEval2(copy.deepcopy(layer), superlook-1, qd)
                 swapApply(self.M, self.rM, [Q1, Q2])
-                costb += (1 + self.deepEval2(copy.deepcopy(layer), superlook-1, qd))
+                costb = (1 + self.deepEval2(copy.deepcopy(layer), superlook-1, qd))
                 swapApply(self.M, self.rM, [Q1, Q2])
 
 
-
-                for node in temp:
-                    node.adapted = False
-                    node.front = False
-                node.front = True
+                for nd in tempA:
+                    nd.adapted = False
+                for nd in tempF:
+                    nd.front = False
 
 
 
@@ -1120,7 +1125,10 @@ class DAGCircuit():
         AllResults = []
         while self.params["Repeat"] > 0:
             self.clean()
-            # random.seed(1406)
+
+            seed = self.experimentStart()
+            random.seed(seed)
+            self.listSeeds.append(seed)
 
             mapp = [X for X in range(len(self.D))]
             random.shuffle(mapp)
@@ -1158,12 +1166,15 @@ class DAGCircuit():
 
 
 
+        bestValue = min(AllResults)
+        bestIt = AllResults.index(bestValue)
 
         print(AllResults)
         print(f"Min: {min(AllResults)}")
+        print(f"Best seed: {self.listSeeds[bestIt]}")
         print(f"Avg: {sum(AllResults)/len(AllResults)}")
         return 0
-    def run_nassc(self):
+    def run_nassc(self, test= False):
         decay = [1]*len(self.D)
 
         self.swapCount = 0
@@ -1186,7 +1197,8 @@ class DAGCircuit():
                     continue
                 speed -= self.speedcap
 
-
+            if test and self.AdaptedGates > self.params["experimentSize"]:
+                return
             # if self.AdaptedGates/self.AllGates > milestone:
             #     print(f"Processing: {100*self.AdaptedGates/self.AllGates:.2f}%")
             #     milestone += 0.1
@@ -1381,7 +1393,37 @@ class DAGCircuit():
 
 
         # print(f"Total Cnots inserted: {self.swapCount}")
+    def experimentStart(self):
+        bestSeed = random.randrange(sys.maxsize)
+        bestValue = 99999999
+        for i in range(self.params["experimentTimes"]):
+            seed = random.randrange(sys.maxsize)
+            random.seed(seed)
 
+
+
+
+            mapp = [X for X in range(len(self.D))]
+            random.shuffle(mapp)
+            for i in range(self.Q):
+                self.initM[i] = mapp[i]
+            for i in self.D.V:
+                self.initrM[i] = mapp.index(i)
+            self.M = copy.deepcopy(self.initM)
+            self.rM = copy.deepcopy(self.initrM)
+
+
+            self.M = copy.deepcopy(self.initM)
+            self.rM = copy.deepcopy(self.initrM)
+
+            self.run_nassc(True)
+
+            if self.swapCount < bestValue:
+                bestSeed = seed
+                bestvalue = self.swapCount
+            
+            self.clean()
+        return bestSeed
 
     def cancelAction(self, node, decay):
         if node.op == "cx" and self.params["PreventiveCancel"] and len(self.front) > 0:

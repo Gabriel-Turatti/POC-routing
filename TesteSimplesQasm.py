@@ -87,10 +87,13 @@ G = generateGrid(3)
 dag = DAGCircuit()
 params = {
     "Lookahead": 9, # Lookahead as it seems to be implemented on SABRE
-    "dumbahead": 28, # My alternative version because i think the other is bad
-    "SuperLookahead": 0, # Tentei inventar um novo tipo de lookahead híbrido mas por enquanto ele ta meio ruim, acho que só tem bug msm
-    "ExtendWeight": 0.60, # Peso da extended layer (SABRE)
+    "dumbahead": 13, # My alternative version because i think the other is bad
+    "SuperLookahead": 2, # Tentei inventar um novo tipo de lookahead híbrido mas por enquanto ele ta meio ruim, acho que só tem bug msm
+    "ExtendWeight": 0.45, # Peso da extended layer (SABRE)
     "Decay": 0.0010, # Decay pra não utilizar os mesmos qubits sempre (SABRE)
+
+    "experimentTimes": 100,
+    "experimentSize": 100,
 
     "PreventiveCancel": True, # Ideia de colocar Swaps adjacentes a CXs recem adaptadas para se aproveitar do cancelamento
     "ThreeFold": True, # Faz a ida e volta 3 vezes para melhorar o mapeamento inicial (SABRE)
@@ -99,7 +102,7 @@ params = {
     "Sight": True, # True = dumbahead, False = Lookahead
 
     "SortK": 0, # Ideia: Escolha uma entre as K+1 melhores candidatas SWAPS
-    "Repeat": 10, # Repete o circuito R vezes, pega o mínimo e a média.
+    "Repeat": 100, # Repete o circuito R vezes, pega o mínimo e a média.
 
     "Visual": False, # Usa o Pygames pra mostrar uma interface do circuito sendo compilado. WASD pra mover, T e R para mudar velociade de compilação.
 }
